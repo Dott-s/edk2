@@ -3269,7 +3269,7 @@ UiDisplayMenu (
             // If the screen has no menu items, and the user didn't select UiReset
             // ignore the selection and go back to reading keys.
             //
-            if (MenuOption != NULL ) {
+            if (MenuOption == NULL ) {
               ASSERT (MenuOption != NULL);
               break;
             }
